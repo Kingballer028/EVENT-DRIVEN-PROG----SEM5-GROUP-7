@@ -1,6 +1,4 @@
-#GROUP-7 SEM5 BIT2101
-
-
+# GROUP-7 SEM5 BIT2101
 # Hospital Management System (PROG209 — Event Driven Programming)
 
 A modern, full-featured **Java Swing** desktop application with **MySQL (XAMPP)** and **JDBC** integration, built for **Limkokwing University of Creative Technology, Sierra Leone** (Course: *PROG209 – Event Driven Programming*).
